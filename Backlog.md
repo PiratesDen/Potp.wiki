@@ -10,13 +10,22 @@ Let’s have first web testing checklist.
 1) Functionality Testing*
 
 2) Performance testing*
+    Web application should sustain to heavy load. Web performance testing should include:
+Web Load Testing
+Web Stress Testing
 
-3) Stress testing*
+Test application performance on different internet connection speed.
+In web load testing test if many users are accessing or requesting the same page. Can system sustain in peak load times? Site should handle many simultaneous user requests, large input data from users, Simultaneous connection to DB, heavy load on specific pages etc.
+
+Stress testing: Generally stress means stretching the system beyond its specification limits. Web stress testing is performed to break the site by giving stress and checked how system reacts to stress and how system recovers from crashes.
+Stress is generally given on input fields, login and sign up areas.
+
+In web performance testing web site functionality on different operating systems, different hardware platforms is checked for software, hardware memory leakage errors,
+
+3) Interface testing(neglegable)
 
 4) Compatibility testing(neglegable)
 
 5) Usability testing(neglegable)
 
 6) Security testing(neglegable)
-
-7) Interface testing(neglegable)
