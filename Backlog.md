@@ -7,14 +7,16 @@
 ***
 Let’s have first web testing checklist.
 
-1) Functionality Testing
+1) Functionality Testing*
 
-2) Usability testing
+2) Performance testing*
 
-3) Interface testing
+3) Stress testing*
 
-4) Compatibility testing
+4) Compatibility testing(neglegable)
 
-5) Performance testing
+5) Usability testing(neglegable)
 
-6) Security testing
+6) Security testing(neglegable)
+
+7) Interface testing(neglegable)
