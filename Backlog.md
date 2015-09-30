@@ -8,6 +8,7 @@
 Let’s have first web testing checklist.
 
 1) Functionality Testing*
+    Test for – all the links in web pages, database connection, forms used in the web pages for submitting or getting information from user, Cookie testing.
 
 2) Performance testing*
     Web application should sustain to heavy load. Web performance testing should include:
